@@ -1,9 +1,13 @@
 # export-kit
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="export-kit — Save text, JSON, CSV and binary to the user's device, and bundle files into a store-only ZIP." width="100%">
+</p>
+<!-- visual:end -->
+
 [![live](https://img.shields.io/badge/live-online-22c55e)](https://drsamonline.github.io/export-kit/)
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
-
-
 
 ![Screenshot](docs/shot.png)
 **Get bytes and files off the device, in the browser.** One file, no build step,
